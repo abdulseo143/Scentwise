@@ -25,7 +25,7 @@
 <article class="doc"><div class="wrap">
 <h1>Privacy Policy</h1>
 <p class="updated">Scentwise · Effective date: December 8, 2026</p>
-<div class="callout"><strong>The short version:</strong> Scentwise has no account, no analytics, no ads and no developer server. What you save stays in your own browser. We do not collect, sell or share your personal data.</div>
+<div class="callout"><strong>The short version:</strong> Scentwise has no account, no analytics, no ads and no developer server. What you save is stored in your own browser and is never sent to us. If you choose to enter a city, it is sent to Open-Meteo to get the temperature. We do not sell your personal data.</div>
 <nav class="toc" aria-label="Contents"><strong>Contents</strong><ol>
 <li><a href="#who">Who we are</a></li><li><a href="#data">Data the extension handles</a></li><li><a href="#network">Network requests</a></li>
 <li><a href="#perms">Permissions and why they are needed</a></li><li><a href="#share">Sharing, selling and advertising</a></li>
@@ -39,8 +39,8 @@
 <h2 id="data">2. Data the extension handles</h2>
 <p>The extension stores the following information <strong>only in your browser</strong>, using Chrome's local extension storage (<code>chrome.storage.local</code>). It is never sent to us, and we cannot see it.</p>
 <table><thead><tr><th>Data</th><th>Details</th></tr></thead><tbody><tr><td>Your wishlist and collection</td><td>Perfume names, brands, sizes, prices, page URLs, target prices, ratings, notes and price history that you save.</td></tr><tr><td>Your wear log</td><td>The date you wore a perfume, plus the temperature and occasion if available.</td></tr><tr><td>Your settings</td><td>Country, extra compare stores, notification preference and, if you enter one, your city and its coordinates.</td></tr></tbody></table>
-<p>The extension reads the content of the web page you are viewing only when you open its side panel or press one of its buttons, and only to provide its features. It does not record your browsing history, keystrokes, form entries, passwords, payment details or messages.</p>
-<p>We do not collect personally identifiable information, health, financial, authentication or location data. The only location-related item is the optional city described above, which you choose to enter and which stays in your browser except for the weather request in section 3.</p>
+<p>The extension reads the content of the web page you are viewing only when you open its side panel or press one of its buttons, and only to provide its features. Separately, it re-checks the product pages saved on your wishlist in the background, as described in section 3. It does not record your browsing history, keystrokes, form entries, passwords, payment details or messages.</p>
+<p>The extension does not handle health, financial or authentication data. The only location data it handles is the optional city described above. If you enter one, the city and its coordinates are stored in your browser and sent to Open-Meteo for the weather requests in section 3. They are never sent to us, and the extension does not use GPS or detect your location.</p>
 
 <h2 id="network">3. Network requests</h2>
 <p>The extension does not talk to any server run by us. To work, it makes these requests directly from your browser:</p>
@@ -63,7 +63,7 @@
 <p>You can export a copy of your data at any time from <strong>More &rarr; Backup &rarr; Export backup</strong>, or turn off price-drop notifications in <strong>More &rarr; Settings</strong>. If you never enter a city, nothing is ever sent to Open-Meteo.</p>
 
 <h2 id="security">8. Security</h2>
-<p>Because your data never leaves your browser, there is no central database to be breached. It is protected by your device and Chrome profile. Keep your device and Chrome up to date, and keep any backup files you export in a safe place.</p>
+<p>Your saved data is stored in your browser, not on a server run by us, so we hold no central database that could be breached. The only data sent from your browser is what is needed for the requests described in section 3. It is protected by your device and Chrome profile. Keep your device and Chrome up to date, and keep any backup files you export in a safe place.</p>
 
 <h2 id="children">9. Children</h2>
 <p>The extension is not directed at children under 13 (or the minimum age in your country), and we do not knowingly collect data from children.</p>
